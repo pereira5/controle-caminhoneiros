@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import './App.css';
+import ChatAssistant from './components/ChatAssistant';
 
 function App() {
   const [registros, setRegistros] = useState([]);
@@ -265,6 +266,7 @@ function App() {
           )}
         </div>
       </main>
+      <ChatAssistant registros={registros} />
     </div>
   );
 }
